@@ -8,3 +8,6 @@
 @media (min-width: 1024px) {
   #linhas .lg\:grid-cols-3 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* Equipe: rolagem suave ao clicar no nome de uma pessoa */
+html { scroll-behavior: smooth; }
