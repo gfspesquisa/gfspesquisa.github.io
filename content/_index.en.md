@@ -24,10 +24,16 @@ sections:
         text: About me
         url: about/
     design:
+      # Capa: foto em assets/media/ escurecida para o texto ficar legível.
       background:
-        gradient_mesh:
-          enable: true
-      size: compact
+        image:
+          filename: capa-inicio.jpg
+          size: cover
+          position: center
+          filters:
+            brightness: 0.35
+        text_color_light: true
+      size: default
   - block: features
     content:
       title: What I study
