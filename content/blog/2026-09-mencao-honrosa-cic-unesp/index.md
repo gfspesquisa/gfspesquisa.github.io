@@ -29,3 +29,5 @@ Depois da colheita do cogumelo-ostra, sobra um grande volume de substrato, o com
 **Autores:** Gabriel Felix da Silva, Philippe Solano Toledo Silva e Ana Maria Rodrigues Cassiolato (FEIS/UNESP).
 
 Agradeço à minha orientadora, Profa. Dra. Ana Maria Rodrigues Cassiolato, aos colegas do Laboratório de Microbiologia da FEIS/UNESP e do DEFERS, e aos parceiros Funghi & Flora e Cogumelos Coloniais.
+
+**Atualização:** o trabalho foi apresentado na 2ª fase do CIC, em Atibaia (SP). [Veja como foi](/noticias/2026-11-cic-unesp-2a-fase/).

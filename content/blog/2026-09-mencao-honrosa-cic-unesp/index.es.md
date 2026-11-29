@@ -29,3 +29,5 @@ Después de la cosecha de la seta ostra, queda un gran volumen de sustrato: el c
 **Autores:** Gabriel Felix da Silva, Philippe Solano Toledo Silva y Ana Maria Rodrigues Cassiolato (FEIS/UNESP).
 
 Agradezco a mi orientadora, la Profa. Dra. Ana Maria Rodrigues Cassiolato, a mis compañeros del Laboratorio de Microbiología de la FEIS/UNESP y del DEFERS, y a nuestros socios Funghi & Flora y Cogumelos Coloniais.
+
+**Actualización:** el trabajo se presentó en la 2.ª fase del CIC, en Atibaia (SP). [Vea cómo fue](/es/noticias/2026-11-cic-unesp-2a-fase/).

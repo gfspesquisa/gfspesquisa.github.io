@@ -9,10 +9,10 @@ sections:
         badge:
           text: News
           color: green
-        text: Visit to FAO headquarters in Rome.
+        text: Presentation at the second round of CIC Unesp, in Atibaia.
         link:
           text: Read more
-          url: news/2026-11-visita-sede-fao-roma/
+          url: news/2026-11-cic-unesp-2a-fase/
       eyebrow: Science outreach · FEIS-UNESP
       title: Fungi, soil and [science that reaches society]
       text: Research in mycology, plant pathology and soil microbiology from a One Health perspective, explained simply for farmers, students and anyone curious.
