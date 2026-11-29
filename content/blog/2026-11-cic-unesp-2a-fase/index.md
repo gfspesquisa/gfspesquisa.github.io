@@ -24,7 +24,9 @@ O composto exaurido é o substrato que sobra depois da colheita do cogumelo-ostr
 
 ![Slide de agradecimentos da apresentação no XXXVIII CIC Unesp](agradecimentos-cic.jpg "Slide de agradecimentos, com os parceiros do trabalho.")
 
-![Estudantes da FEIS/UNESP reunidos no XXXVIII CIC Unesp, em Atibaia](grupo-feis-cic.jpg "Com colegas da Unesp na 2ª fase do CIC, em Atibaia.")
+No evento, também tive a oportunidade de conhecer o biólogo e divulgador científico **Átila Iamarino**, uma inspiração para quem, como eu, quer levar a ciência para fora do laboratório.
+
+![Estudantes da Unesp com o biólogo Átila Iamarino no XXXVIII CIC Unesp, em Atibaia](grupo-feis-cic.jpg "Com colegas da Unesp e o biólogo e divulgador científico Átila Iamarino, na 2ª fase do CIC, em Atibaia.")
 
 **Autores:** Gabriel Felix da Silva, Philippe Solano Toledo Silva e Ana Maria Rodrigues Cassiolato (FEIS/UNESP).
 

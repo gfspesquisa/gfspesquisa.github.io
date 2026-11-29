@@ -24,7 +24,9 @@ El compost agotado es el sustrato que queda tras la cosecha de la seta ostra. Co
 
 ![Diapositiva de agradecimientos de la presentación en el XXXVIII CIC Unesp](agradecimentos-cic.jpg "Diapositiva de agradecimientos, con los socios del trabajo.")
 
-![Estudiantes de la FEIS/UNESP reunidos en el XXXVIII CIC Unesp, en Atibaia](grupo-feis-cic.jpg "Con compañeros de la Unesp en la 2.ª fase del CIC, en Atibaia.")
+En el evento también tuve la oportunidad de conocer al biólogo y divulgador científico **Átila Iamarino**, una inspiración para quienes, como yo, queremos llevar la ciencia fuera del laboratorio.
+
+![Estudiantes de la Unesp con el biólogo Átila Iamarino en el XXXVIII CIC Unesp, en Atibaia](grupo-feis-cic.jpg "Con compañeros de la Unesp y el biólogo y divulgador científico Átila Iamarino, en la 2.ª fase del CIC, en Atibaia.")
 
 **Autores:** Gabriel Felix da Silva, Philippe Solano Toledo Silva y Ana Maria Rodrigues Cassiolato (FEIS/UNESP).
 

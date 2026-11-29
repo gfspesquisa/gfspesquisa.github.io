@@ -24,7 +24,9 @@ Spent substrate is what is left after the oyster mushroom harvest. We compared f
 
 ![Acknowledgements slide from the presentation at the 38th CIC Unesp](agradecimentos-cic.jpg "Acknowledgements slide, with the project's partners.")
 
-![FEIS/UNESP students together at the 38th CIC Unesp, in Atibaia](grupo-feis-cic.jpg "With UNESP colleagues at the second round of the CIC, in Atibaia.")
+At the event, I also had the chance to meet biologist and science communicator **Átila Iamarino**, an inspiration for those of us who want to take science beyond the lab.
+
+![UNESP students with biologist Átila Iamarino at the 38th CIC Unesp, in Atibaia](grupo-feis-cic.jpg "With UNESP colleagues and biologist and science communicator Átila Iamarino, at the second round of the CIC, in Atibaia.")
 
 **Authors:** Gabriel Felix da Silva, Philippe Solano Toledo Silva and Ana Maria Rodrigues Cassiolato (FEIS/UNESP).
 
